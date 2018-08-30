@@ -1,1 +1,1 @@
-![](https://res.cloudinary.com/betogrun/image/upload/v1535556852/database_diagram_jmrb0h.png)
+![](https://res.cloudinary.com/betogrun/image/upload/v1535589024/database_diagram_e4pgbq.png)
